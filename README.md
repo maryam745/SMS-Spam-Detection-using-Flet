@@ -1,6 +1,4 @@
-Here’s a **concise, professional GitHub-ready README** for your project:
 
-````markdown
 # SMS Spam Detection using Flet
 
 ## Description
